@@ -1,0 +1,708 @@
+
+
+:root {
+  /* Tipografías */
+  --font-title: 'Montserrat', sans-serif;
+  --font-body: 'HK Grotesk Pro', 'Hanken Grotesk', sans-serif;
+
+  /* Paleta de colores del proyecto */
+  --color-pino: #013818;
+  --color-cazador: #026841;
+  --color-cian-oscuro: #009471;
+  --color-menta: #5beda7;
+  --color-sombra-verde: #168D28;
+  --color-turquesa: #5FB7B0;
+  --color-guinda: #7A0B1A;
+  --color-mostaza: #E7B61A;
+
+  --canvas-bg: #e9f2ec;
+  --page-bg: #f8fbf9;
+  --wire-bg: #eef5f0;
+  --text-main: var(--color-pino);
+  --text-muted: var(--color-cazador);
+  --text-light: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--canvas-bg);
+  color: var(--text-main);
+  padding: 24px 14px;
+  line-height: 1.45;
+}
+
+h1, h2, h3, .brand-logo, .uvm-badge {
+  font-family: var(--font-title);
+}
+
+.outer-canvas {
+  display: flex;
+  justify-content: center;
+}
+
+.wireframe-page {
+  width: 100%;
+  max-width: 820px;
+  background-color: var(--page-bg);
+  border: 2px solid var(--color-pino);
+  padding: 18px 22px 22px;
+}
+
+/* Header */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1.5px solid var(--color-pino);
+  background-color: #ffffff;
+  padding: 10px 16px;
+  margin-bottom: 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Contenedor y tamaño del logo */
+{.brand-logo-link 
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-logo-img {
+  height: 46px;
+  width: auto;
+  display: block;
+  border-radius: 6px;
+  background-color: var(--color-pino);
+  padding: 4px 8px;
+}
+.main-nav {
+  display: flex;
+  gap: 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.main-nav a {
+  color: var(--color-cazador);
+  text-decoration: none;
+  border-bottom: 1.5px solid transparent;
+}
+
+.main-nav a:hover {
+  color: var(--color-pino);
+  border-bottom-color: var(--color-mostaza);
+}
+
+.uvm-badge {
+  border: 1.5px solid var(--color-pino);
+  padding: 3px 10px;
+  font-weight: 800;
+  font-size: 0.8rem;
+  background-color: var(--color-mostaza);
+  color: var(--color-pino);
+}
+
+/* Hero */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 18px;
+  align-items: center;
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--color-pino);
+  color: var(--text-light);
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.08;
+  margin-bottom: 10px;
+  color: var(--color-menta);
+}
+
+.hero-text p {
+  font-size: 0.82rem;
+  color: #e6f4ec;
+  line-height: 1.5;
+  margin-bottom: 14px;
+  max-width: 360px;
+}
+
+.hero-placeholder {
+  height: 145px;
+  border: 1.5px dashed var(--color-menta);
+  background-color: var(--color-cazador);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.76rem;
+  color: var(--text-light);
+}
+
+/* Buscador y Filtros */
+.search-section {
+  border: 1.5px solid var(--color-pino);
+  background-color: #ffffff;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.search-section h2,
+.featured-section h2,
+.info-box h2,
+.suggest-box h2 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-pino);
+  margin-bottom: 10px;
+}
+
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 7px 10px;
+  border: 1.5px solid var(--color-cazador);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--color-pino);
+  background-color: var(--wire-bg);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pill {
+  padding: 4px 12px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  font-family: var(--font-body);
+  border: 1.5px solid var(--color-cazador);
+  background-color: var(--wire-bg);
+  color: var(--color-pino);
+  cursor: pointer;
+}
+
+.pill.active,
+.pill:hover {
+  background-color: var(--color-cazador);
+  color: var(--text-light);
+}
+
+/* Fauna Destacada (4 columnas) */
+.featured-section {
+  border: 1.5px solid var(--color-pino);
+  background-color: #ffffff;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.animal-card {
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--wire-bg);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.animal-card h3 {
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--color-pino);
+  letter-spacing: 0.3px;
+}
+
+.card-img-box {
+  height: 120px;
+  width: 100%;
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--color-turquesa);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.animal-card:hover .card-img-box img {
+  transform: scale(1.04);
+}
+
+/* Tarjetas más grandes en la subpágina de Especies */
+.species-detailed-grid .card-img-box {
+  height: 175px;
+}
+
+/* 4. Imágenes de apoyo en "¿Sabías qué...?" o mapas */
+.info-placeholder {
+  height: 110px;
+  width: 100%;
+  border: 1.5px solid var(--color-cian-oscuro);
+  background-color: var(--color-menta);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.info-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-img-box {
+  height: 76px;
+  border: 1px dashed var(--color-cian-oscuro);
+  background-color: var(--color-turquesa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-pino);
+  text-align: center;
+  padding: 4px;
+}
+
+.card-lines {
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--color-pino);
+}
+
+.btn-card {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--color-mostaza);
+  color: var(--color-pino);
+  cursor: pointer;
+}
+
+.btn-card:hover {
+  background-color: var(--color-sombra-verde);
+  color: var(--text-light);
+}
+
+/* Sección inferior de 2 columnas */
+.bottom-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.info-box,
+.suggest-box {
+  border: 1.5px solid var(--color-pino);
+  background-color: #ffffff;
+  padding: 14px 16px;
+}
+
+.info-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin-bottom: 10px;
+}
+
+.info-placeholder {
+  height: 78px;
+  border: 1.5px dashed var(--color-cian-oscuro);
+  background-color: var(--color-menta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-pino);
+  margin-bottom: 10px;
+}
+
+.suggest-box label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-pino);
+  margin-bottom: 4px;
+}
+
+.suggest-box input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1.5px solid var(--color-cazador);
+  background-color: var(--wire-bg);
+  color: var(--color-pino);
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  margin-bottom: 10px;
+}
+
+.form-msg {
+  margin-top: 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-sombra-verde);
+}
+
+/* Botones generales */
+.btn-dark {
+  background-color: var(--color-mostaza);
+  color: var(--color-pino);
+  border: 1.5px solid var(--color-pino);
+  padding: 7px 14px;
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.hero-section .btn-dark {
+  border-color: var(--color-mostaza);
+}
+
+.btn-dark:hover {
+  background-color: var(--color-sombra-verde);
+  color: var(--text-light);
+}
+
+.btn-sm {
+  padding: 5px 12px;
+  font-size: 0.72rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Footer */
+.site-footer {
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--color-guinda);
+  color: var(--text-light);
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-col span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-mostaza);
+}
+
+.footer-links {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--color-menta);
+}
+
+/* Responsivo */
+@media (max-width: 760px) {
+  .hero-section,
+  .bottom-two-col {
+    grid-template-columns: 1fr;
+  }
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================================
+   ADOPCIONES: CARRITO Y FINALIZAR ADOPCIÓN
+   (usado por Paginas/adopcion.html)
+========================================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.main-nav {
+  flex-wrap: wrap;
+}
+
+#contador {
+  background-color: var(--color-mostaza);
+  color: var(--color-pino);
+  padding: 1px 7px;
+  border-radius: 20px;
+  font-weight: 800;
+}
+
+/* Presentación */
+.etiqueta {
+  color: var(--color-mostaza) !important;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 6px !important;
+}
+
+.beneficios {
+  display: grid;
+  gap: 8px;
+  font-size: 0.76rem;
+}
+
+.beneficios p {
+  border: 1.5px dashed var(--color-menta);
+  background-color: var(--color-cazador);
+  padding: 8px 10px;
+}
+
+.beneficios strong {
+  display: block;
+  color: var(--color-menta);
+}
+
+/* Tarjetas de adopción */
+.adopcion-grid .card-img-box {
+  height: 120px;
+  padding: 0;
+  border-style: solid;
+}
+
+.estado-riesgo {
+  align-self: center;
+  background-color: var(--color-guinda);
+  color: var(--text-light);
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.precio {
+  display: block;
+  text-align: center;
+  color: var(--color-cazador);
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+/* Carrito */
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1.5px solid var(--color-turquesa);
+  padding: 10px 0;
+  font-size: 0.8rem;
+}
+
+.fila img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 1.5px solid var(--color-pino);
+  border-radius: 6px;
+}
+
+.fila .descripcion {
+  flex: 1;
+  min-width: 150px;
+  font-weight: 600;
+}
+
+.fila input {
+  width: 62px;
+  padding: 6px;
+  border: 1.5px solid var(--color-cazador);
+  background-color: var(--wire-bg);
+  color: var(--color-pino);
+  font: inherit;
+}
+
+.eliminar {
+  border: 1.5px solid var(--color-guinda);
+  background-color: #ffffff;
+  color: var(--color-guinda);
+  padding: 6px 10px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.eliminar:hover {
+  background-color: var(--color-guinda);
+  color: var(--text-light);
+}
+
+.carrito-vacio {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding: 8px 0;
+}
+
+.totales,
+.resumen {
+  border: 1.5px solid var(--color-pino);
+  background-color: var(--wire-bg);
+  padding: 12px 14px;
+  margin: 12px 0;
+  font-size: 0.8rem;
+}
+
+.resumen {
+  margin: 0;
+  align-self: start;
+}
+
+.resumen h3,
+.adopcion-form h3,
+.confirmacion h3 {
+  font-size: 0.86rem;
+  color: var(--color-cazador);
+  margin-bottom: 6px;
+}
+
+.gran-total {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-guinda);
+  margin: 4px 0;
+}
+
+.nota,
+.totales small,
+.resumen small {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* Finalizar adopción */
+.checkout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(200px, 1fr);
+  gap: 14px;
+}
+
+.adopcion-form {
+  border: 1.5px solid var(--color-pino);
+  background-color: #ffffff;
+  padding: 14px 16px;
+}
+
+.adopcion-form h3:not(:first-child) {
+  margin-top: 14px;
+}
+
+.adopcion-form label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  margin: 10px 0 4px;
+}
+
+.adopcion-form input,
+.adopcion-form select {
+  width: 100%;
+  padding: 7px 8px;
+  border: 1.5px solid var(--color-cazador);
+  background-color: var(--wire-bg);
+  color: var(--color-pino);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+}
+
+.adopcion-form input:focus,
+.adopcion-form select:focus,
+.fila input:focus {
+  outline: 2px solid var(--color-mostaza);
+}
+
+.adopcion-form .nota {
+  margin: 10px 0;
+}
+
+.aviso {
+  background-color: #fdf3cf;
+  border-left: 4px solid var(--color-mostaza);
+  padding: 8px 10px;
+  font-size: 0.76rem;
+  margin-bottom: 12px;
+}
+
+.confirmacion {
+  border: 2px solid var(--color-cazador);
+  background-color: #e3f6ec;
+  padding: 14px 16px;
+  margin-top: 14px;
+  font-size: 0.8rem;
+}
+
+.confirmacion .aviso {
+  margin: 10px 0;
+}
+
+@media (max-width: 760px) {
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+}

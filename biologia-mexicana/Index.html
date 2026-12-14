@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VivoBalam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/styles.css">
+</head>
+<body>
+
+  <div class="outer-canvas">
+    <main class="wireframe-page">
+
+      <!-- Encabezado -->
+     <header class="top-bar">
+  <a href="index.html" class="brand-logo-link">
+    <img src="Imagenes/Logo_vivobalam.PNG" alt="Logo Vivobalam" class="brand-logo-img">
+  </a>
+        <nav class="main-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="Paginas/especies.html">Especies</a>
+          <a href="Paginas/habitats.html">Hábitats</a>
+          <a href="Paginas/conservacion.html">Conservación</a>
+          <a href="Paginas/adopcion.html">Adopta</a>
+        </nav>
+        <div class="uvm-badge">UVM</div>
+      </header>
+
+      <!-- Sección Hero -->
+      <section class="hero-section">
+        <div class="hero-text">
+          <h1>BIODIVERSIDAD<br>DE MÉXICO</h1>
+          <p>Explora las especies emblemáticas de México y conoce sus hábitats y estado de conservación.</p>
+          <a href="#fauna" class="btn-dark">Explorar especies</a>
+        </div>
+        <div class="hero-placeholder">
+          <span class="placeholder-label">Imagen / Ilustración Principal</span>
+        </div>
+      </section>
+
+      <!-- Buscador y Filtros -->
+      <section class="search-section" id="buscador">
+        <h2>Encuentra un animal</h2>
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Buscar por nombre o hábitat...">
+          <button type="button" id="searchBtn" class="btn-dark">Buscar</button>
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="pill active" data-filter="todos">Todos</button>
+          <button type="button" class="pill" data-filter="selva">Selva</button>
+          <button type="button" class="pill" data-filter="desierto">Desierto</button>
+          <button type="button" class="pill" data-filter="bosque">Bosque</button>
+          <button type="button" class="pill" data-filter="costas">Costas</button>
+          <button type="button" class="pill" data-filter="lagos">Lagos</button>
+        </div>
+      </section>
+
+      <!-- Fauna Destacada (4 tarjetas) -->
+      <section class="featured-section" id="fauna">
+        <h2>Fauna destacada</h2>
+        <div class="featured-grid">
+
+          <!-- Tarjeta 1: Cacomixtle -->
+          <article class="animal-card" data-name="cacomixtle" data-habitat="bosque selva">
+            <h3>CACOMIXTLE</h3>
+            <div class="card-img-box"><span>Foto / Ilustración</span></div>
+            <div class="card-lines">
+              <p><strong>Hábitat:</strong> Bosques y selvas</p>
+              <p><strong>Dato:</strong> Ágil trepador nocturno</p>
+            </div>
+            <button type="button" class="btn-card">Ver ficha</button>
+          </article>
+
+          <!-- Tarjeta 2: Vaquita Marina -->
+          <article class="animal-card" data-name="vaquita marina phocoena sinus" data-habitat="costas">
+  <h3>VAQUITA MARINA</h3>
+  <div class="card-img-box">
+    <img src="Imagenes/vaquita.png" alt="Vaquita marina">
+  </div>
+  <p class="card-description">
+    La vaquita marina es una marsopa de hasta 1.5 m y unos 50 kg, de lomo gris, vientre claro y anillos negros alrededor de los ojos. Vive unos 20 años en aguas poco profundas, se alimenta de peces, calamares y crustáceos, y se orienta mediante ecolocalización.
+  </p>
+  <a href="paginas/especies.html#vaquita-marina" class="btn-card" style="text-align:center; text-decoration:none;">Ver ficha completa</a>
+</article>
+
+          <!-- Tarjeta 3: Axolote -->
+         <article class="animal-card" data-name="axolote ajolote ambystoma mexicanum" data-habitat="lagos">
+  <h3>AXOLOTE</h3>
+  <div class="card-img-box">
+    <img src="Imagenes/axolotl.png" alt="Axolote mexicano">
+  </div>
+  <p class="card-description">
+    El axolote es un anfibio endémico de los canales de Xochimilco que conserva sus branquias externas y aleta dorsal durante toda su vida adulta. Se alimenta de pequeños crustáceos e insectos y destaca por su extraordinaria capacidad para regenerar extremidades y órganos.
+  </p>
+  <a href="paginas/especies.html#axolote" class="btn-card" style="text-align:center; text-decoration:none;">Ver ficha completa</a>
+</article>
+
+          <!-- Tarjeta 4: Mapa Interactivo -->
+          <article class="animal-card map-card" data-name="mapa interactivo" data-habitat="todos selva desierto bosque costas lagos">
+            <h3>MAPA INTERACTIVO</h3>
+            <div class="card-img-box"><span>Mapa de México</span></div>
+            <div class="card-lines">
+              <p>Explora regiones y distribución de especies.</p>
+            </div>
+            <button type="button" class="btn-card" id="btnMapa">Abrir mapa</button>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Sección Inferior: ¿Sabías qué...? y Sugiere un animal -->
+      <section class="bottom-two-col" id="sugerir">
+        <div class="info-box">
+          <h2>¿Sabías qué...?</h2>
+          <p class="info-desc">México se encuentra entre los países megadiversos del mundo por su variedad de climas y ecosistemas.</p>
+          <div class="info-placeholder"><span>Dato visual / Infografía</span></div>
+          <button type="button" class="btn-dark btn-sm" id="btnDato">Ver más datos</button>
+        </div>
+
+        <div class="suggest-box">
+          <h2>Sugiere un animal</h2>
+          <form id="suggestForm">
+            <label for="animalName">Nombre de la especie</label>
+            <input type="text" id="animalName" placeholder="Ej. Lobo mexicano" required>
+
+            <label for="animalHabitat">Hábitat principal</label>
+            <input type="text" id="animalHabitat" placeholder="Ej. Bosque templado" required>
+
+            <button type="submit" class="btn-dark btn-full">Enviar sugerencia</button>
+          </form>
+          <p id="formMessage" class="form-msg" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-col">
+          <strong>VivoBalam</strong>
+          <span>Proyecto Académico · UVM</span>
+        </div>
+        <div class="footer-links">
+          <a href="Paginas/contacto.html">Contacto</a>
+          <a href="../index.html#sugerir">Redes Sociales</a>
+          <a href="Paginas/aviso-privacidad.html">Aviso de Privacidad</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

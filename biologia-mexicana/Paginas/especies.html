@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Especies | VivoBalam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Estilos/styles.css">
+</head>
+<body>
+  <div class="outer-canvas">
+    <main class="wireframe-page">
+
+       <!-- Encabezado -->
+     <header class="top-bar">
+  <a href="index.html" class="brand-logo-link">
+    <img src="Imagenes/Logo_vivobalam.PNG" alt="Logo Vivobalam" class="brand-logo-img">
+  </a>
+        <nav class="main-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="Paginas/especies.html">Especies</a>
+          <a href="Paginas/habitats.html">Hábitats</a>
+          <a href="Paginas/conservacion.html">Conservación</a>
+          <a href="adopcion.html">Adopta</a>
+        </nav>
+        <div class="uvm-badge">UVM</div>
+      </header>
+
+      <section class="search-section">
+        <h1>ESPECIES DE MÉXICO</h1>
+        <p class="info-desc">Clasificación general de la fauna mexicana por grupo.</p>
+        <div class="filter-pills" id="subpageFilters">
+          <button type="button" class="pill active" data-group="todas">Todas</button>
+          <button type="button" class="pill" data-group="marinas">Marinas</button>
+          <button type="button" class="pill" data-group="aereas">Aéreas</button>
+          <button type="button" class="pill" data-group="terrestres">Terrestres</button>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <h2>Grupos de especies</h2>
+        <div class="featured-grid">
+          <article class="animal-card" data-group="marinas">
+            <h3>MARINAS</h3>
+            <div class="card-img-box"><span>Vaquita </span></div>
+           <article class="animal-card" id="vaquita-marina" data-group="marinas">
+      <h3>VAQUITA MARINA (<em>Phocoena sinus</em>)</h3>
+      <div class="card-img-box">
+        <img src="Imagenes/vaquita.png" alt="Vaquita marina">
+      </div>
+      <p class="card-description">
+        La vaquita marina es una marsopa de hasta 1.5 m y unos 50 kg, de lomo gris, vientre claro y anillos negros alrededor de los ojos. Vive unos 20 años en aguas poco profundas, se alimenta de peces, calamares y crustáceos, y se orienta mediante ecolocalización. Es tímida, suele andar sola o en grupos pequeños y, tras una gestación de 10 a 11 meses, tiene una sola cría, por lo general cada uno o dos años.
+            <button type="button" class="btn-card">Ver marinas</button>
+          </article>
+
+          <article class="animal-card" data-group="aereas">
+            <h3>AÉREAS</h3>
+            <div class="card-img-box"><span>Quetzal </span></div>
+            <<div class="card-img-box">
+        <img src="Imagenes/quetzal.png" alt="Vaquita marina">
+      </div>
+              <p>Aves y especies voladoras endémicas y migratorias.</p>
+            </div>
+            <button type="button" class="btn-card">Ver aéreas</button>
+          </article>
+
+          <article class="animal-card" data-group="terrestres">
+            <h3>TERRESTRES</h3>
+            <div class="card-img-box"></div><span> Tapir / Lobo</span></div>
+            <div class="card-lines">
+              <img src="Imagenes/lobo.png" alt="Lobo">
+              <p>El lobo gris mexicano es la subespecie más pequeña de lobo gris en Norteamérica. Vive en manadas familiares y caza venados y pecaríes, entre otros animales. Casi desapareció por la caza y el envenenamiento, y aunque los programas de reintroducción han ayudado a recuperarlo, sigue en peligro de extinción.</p>
+              <img src="Imagenes/tapir.png">
+              <p>El tapir centroamericano (Tapirus bairdii) es el mamífero terrestre silvestre más grande de México: puede pesar hasta 300 kg y se reconoce por su hocico alargado en forma de pequeña trompa. Vive en selvas y humedales del sureste, donde suele estar activo de noche y nada muy bien. Come hojas, brotes y frutos, por lo que ayuda a dispersar semillas, y suele tener una sola cría, con el pelaje marcado por rayas y manchas blancas. Está en peligro de extinción por la deforestación y la caza.</p>
+            </div>
+            <button type="button" class="btn-card">Ver terrestres</button>
+          </article>
+
+          <article class="animal-card" data-group="terrestres">
+            <h3>ANFIBIOS Y REPTILES</h3>
+            <div class="card-img-box"><span>Axolote</span></div>
+        <img src="Imagenes/axolotl.png" alt="Axolote">
+      </div>
+      <p class="card-description">
+        El ajolote mexicano (Ambystoma mexicanum) es un anfibio originario del Valle de México que suele vivir siempre en el agua y conserva sus branquias externas de adulto. Puede regenerar patas, cola y partes de órganos, y hoy está en peligro crítico de extinción, con Xochimilco como su principal refugio.
+      </p>
+            <button type="button" class="btn-card">Ver ficha</button>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-col">
+          <strong>VivoBalam</strong>
+          <span>Proyecto Académico · UVM</span>
+        </div>
+        <div class="footer-links">
+             <a href="Paginas/contacto.html">Contacto</a>
+          <a href="../index.html#sugerir">Redes Sociales</a>
+          <a href="Paginas/aviso-privacidad.html">Aviso de Privacidad</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+  <script src="../js/script.js"></script>
+</body>
+</html>

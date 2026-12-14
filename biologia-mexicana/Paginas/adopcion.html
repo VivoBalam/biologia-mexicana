@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopta un animal | VivoBalam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Estilos/styles.css">
+  <script src="../js/animales.js" defer></script>
+  <script src="../js/carrito.js" defer></script>
+  <script src="../js/checkout.js" defer></script>
+</head>
+<body>
+  <div class="outer-canvas">
+    <main class="wireframe-page">
+
+      <!-- Encabezado -->
+      <header class="top-bar">
+        <a href="../Index.html" class="brand-logo-link">
+          <img src="../Imagenes/Logo_vivobalam.PNG" alt="Logo Vivobalam" class="brand-logo-img">
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="../Index.html">Inicio</a>
+          <a href="especies.html">Especies</a>
+          <a href="habitats.html">Hábitats</a>
+          <a href="conservacion.html">Conservación</a>
+          <a href="#adopciones">Adopta</a>
+          <a href="#carrito">Carrito <span id="contador">0</span></a>
+        </nav>
+        <div class="uvm-badge">UVM</div>
+      </header>
+
+      <!-- Presentación -->
+      <section class="hero-section adopcion-hero">
+        <div class="hero-text">
+          <p class="etiqueta">ADOPCIÓN SIMBÓLICA</p>
+          <h1>ADOPTA UN ANIMAL<br>EN PELIGRO</h1>
+          <p>Tu adopción es un donativo: el dinero recaudado se destina a la conservación de la especie que elijas y de su hábitat. El animal permanece libre, en su entorno natural.</p>
+          <a href="#adopciones" class="btn-dark">Elegir un animal</a>
+        </div>
+        <div class="beneficios">
+          <p><strong>🌱 Proteges su hábitat</strong> Restauración y vigilancia.</p>
+          <p><strong>🔬 Apoyas la ciencia</strong> Monitoreo y reproducción.</p>
+          <p><strong>📜 Recibes un certificado</strong> Con el nombre que tú elijas.</p>
+        </div>
+      </section>
+
+      <!-- ÚNICA SECCIÓN DE ADOPCIONES (4 opciones) -->
+      <section class="featured-section" id="adopciones">
+        <h2>Elige a quién adoptar</h2>
+        <p class="info-desc">Cuatro especies mexicanas en peligro de extinción necesitan tu ayuda.</p>
+
+        <div class="featured-grid adopcion-grid">
+
+          <!-- ADOPCIÓN 1 -->
+          <article class="animal-card">
+            <h3>VAQUITA MARINA</h3>
+            <div class="card-img-box">
+              <img src="../Imagenes/vaquita.png" alt="Vaquita marina">
+            </div>
+            <span class="estado-riesgo">En peligro crítico</span>
+            <p class="card-lines">Tu donativo apoya el retiro de redes fantasma y la vigilancia en el Alto Golfo de California.</p>
+            <span class="precio">$500 MXN</span>
+            <button type="button" class="btn-card btn-adoptar" data-id="vaquita">Adoptar</button>
+          </article>
+
+          <!-- ADOPCIÓN 2 -->
+          <article class="animal-card">
+            <h3>AXOLOTE</h3>
+            <div class="card-img-box">
+              <img src="../Imagenes/axolotl.png" alt="Axolote mexicano">
+            </div>
+            <span class="estado-riesgo">En peligro crítico</span>
+            <p class="card-lines">Tu donativo apoya la restauración de canales y refugios en las chinampas de Xochimilco.</p>
+            <span class="precio">$250 MXN</span>
+            <button type="button" class="btn-card btn-adoptar" data-id="axolote">Adoptar</button>
+          </article>
+
+          <!-- ADOPCIÓN 3 -->
+          <article class="animal-card">
+            <h3>LOBO MEXICANO</h3>
+            <div class="card-img-box">
+              <img src="../Imagenes/lobo.png" alt="Lobo gris mexicano">
+            </div>
+            <span class="estado-riesgo">En peligro de extinción</span>
+            <p class="card-lines">Tu donativo apoya los programas de reproducción y reintroducción en la Sierra Madre.</p>
+            <span class="precio">$400 MXN</span>
+            <button type="button" class="btn-card btn-adoptar" data-id="lobo">Adoptar</button>
+          </article>
+
+          <!-- ADOPCIÓN 4 -->
+          <article class="animal-card">
+            <h3>TAPIR</h3>
+            <div class="card-img-box">
+              <img src="../Imagenes/tapir.png" alt="Tapir centroamericano">
+            </div>
+            <span class="estado-riesgo">En peligro de extinción</span>
+            <p class="card-lines">Tu donativo apoya la protección de selvas y corredores biológicos del sureste.</p>
+            <span class="precio">$350 MXN</span>
+            <button type="button" class="btn-card btn-adoptar" data-id="tapir">Adoptar</button>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN CARRITO -->
+      <section class="featured-section" id="carrito">
+        <h2>Tu carrito de adopciones</h2>
+        <div id="lista-carrito" aria-live="polite"></div>
+        <div class="totales">
+          <p>Donativo por adopciones: <strong id="subtotal">$0.00</strong></p>
+          <p>Certificado: <strong id="certificado-carrito">$0.00</strong></p>
+          <p class="gran-total">Total estimado: <strong id="total-carrito">$0.00</strong></p>
+          <small>El costo del certificado depende del tipo que elijas en el formulario.</small>
+        </div>
+        <a class="btn-dark" href="#checkout">Continuar con mi adopción</a>
+      </section>
+
+      <!-- SECCIÓN FINALIZAR ADOPCIÓN -->
+      <section class="featured-section" id="checkout">
+        <h2>Finalizar adopción</h2>
+        <p class="aviso">Demostración académica: este formulario no envía datos ni realiza cobros. Revisa tu adopción antes de continuar.</p>
+
+        <div class="checkout-grid">
+          <form id="form-adopcion" class="adopcion-form" novalidate>
+            <h3>Datos de quien adopta</h3>
+            <label for="nombre">Nombre completo *</label>
+            <input id="nombre" name="nombre" autocomplete="name" required maxlength="100">
+            <label for="correo">Correo electrónico *</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="150">
+            <label for="telefono">Teléfono (10 dígitos) *</label>
+            <input id="telefono" name="telefono" type="tel" inputmode="numeric" pattern="[0-9]{10}" required placeholder="5512345678">
+
+            <h3>Certificado de adopción</h3>
+            <label for="titular">Nombre que aparecerá en el certificado</label>
+            <input id="titular" name="titular" maxlength="100" placeholder="Opcional: ideal si es un regalo">
+            <label for="certificado">Tipo de certificado *</label>
+            <select id="certificado" name="certificado" required>
+              <option value="digital">Digital por correo: sin costo</option>
+              <option value="impreso">Impreso con envío a domicilio: $80</option>
+            </select>
+
+            <div id="campos-envio" hidden>
+              <label for="calle">Calle y número *</label>
+              <input id="calle" name="calle" autocomplete="street-address" maxlength="150">
+              <label for="ciudad">Ciudad / municipio *</label>
+              <input id="ciudad" name="ciudad" maxlength="100">
+              <label for="estado">Estado *</label>
+              <input id="estado" name="estado" maxlength="100">
+              <label for="cp">Código postal (5 dígitos) *</label>
+              <input id="cp" name="cp" inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code">
+            </div>
+
+            <p class="nota">Montos de ejemplo con fines académicos.</p>
+            <button class="btn-dark btn-full" type="submit">Revisar adopción</button>
+            <p id="mensaje" class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="resumen">
+            <h3>Resumen de adopción</h3>
+            <div id="resumen-items"></div>
+            <p>Donativo: <strong id="resumen-subtotal">$0.00</strong></p>
+            <p>Certificado: <strong id="resumen-certificado">$0.00</strong></p>
+            <p class="gran-total">Total: <strong id="resumen-total">$0.00</strong></p>
+            <small>El 100% del donativo se destina a la conservación de las especies adoptadas.</small>
+          </aside>
+        </div>
+
+        <div id="confirmacion" class="confirmacion" hidden tabindex="-1">
+          <h3>Vista previa de tu adopción</h3>
+          <div id="detalle-confirmacion"></div>
+          <p class="aviso">Adopción NO registrada y pago NO realizado. Para recibir donativos reales se requiere un servidor, registro de adopciones y una pasarela de pago.</p>
+          <button id="editar" type="button" class="btn-dark">Editar datos</button>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-col">
+          <strong>VivoBalam</strong>
+          <span>Proyecto Académico · UVM</span>
+        </div>
+        <div class="footer-links">
+          <a href="contacto.html">Contacto</a>
+          <a href="../Index.html#sugerir">Redes Sociales</a>
+          <a href="aviso-privacidad.html">Aviso de Privacidad</a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+</body>
+</html>
